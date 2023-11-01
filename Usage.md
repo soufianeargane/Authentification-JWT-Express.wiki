@@ -30,6 +30,7 @@ Use npm to install the project dependencies listed in the package.json file:
 Create a .env file in the project root directory to store your environment variables. You can use the .env.example file as a template.
 
 > cp .env.example .env
+
 Open the .env file and set the required variables, such as your database connection details and JWT secret.
 
 ## Start the Application:
@@ -37,5 +38,6 @@ Open the .env file and set the required variables, such as your database connect
 To start the application, run the following command:
 
 > npm start
+
 The application should now be running on http://localhost:3000. You can consume the API endpoints now in your front-end app or postmen
 
